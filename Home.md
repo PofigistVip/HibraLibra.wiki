@@ -4,6 +4,7 @@ Welcome to the HibraLibra wiki!
 # WOW
 <a href="images/Lesson-2/Screenshot_10.png">
 ![Рисуночек](images/Lesson-2/Screenshot_10.png)
+
 # Header 1
 Просто текст
 ## Header 2
