@@ -1,7 +1,7 @@
 Welcome to the HibraLibra wiki!
 ![Рисуночек](images/Lesson-2/Screenshot_2-1.png)
 ![Рисуночек](images/Lesson-2/Example10.png)
-![Рисуночек](images/Lesson-2/Screenshot_10.png)
+![Рисуночек](images/Lesson-2/Screenshot_10.png = 250x)
 # Header 1
 Просто текст
 ## Header 2
